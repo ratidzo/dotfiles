@@ -1,6 +1,5 @@
 vim.o.winborder = "rounded"
 
-
 vim.diagnostic.config({
   float = {
     -- Custom border with extra top & bottom padding lines

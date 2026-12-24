@@ -1,6 +1,7 @@
 require("config.lazy")
 require("config.keymaps")
 
+vim.opt.mouse = ""
 vim.o.background = "dark" -- or "light" for light mode
 vim.cmd([[colorscheme gruvbox]])
 
