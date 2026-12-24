@@ -20,3 +20,4 @@ vim.diagnostic.config({
     suffix = "  ",   -- Right padding after each diagnostic message
   },
 })
+
