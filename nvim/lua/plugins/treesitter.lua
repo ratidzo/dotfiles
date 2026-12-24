@@ -1,14 +1,8 @@
-return {
-  'nvim-treesitter/nvim-treesitter',
-  lazy = false,
-  build = ':TSUpdate',
-  opts = {
-  	ensure_installed = {
-		"typescript",
-		"c",
-		"python",
-		"lua"
 
-	}
-  }
+return {
+  "nvim-treesitter/nvim-treesitter",
+  build = ":TSUpdate",
+  config = function()
+    require("nvim-treesitter").install({ "typescript", "tsx", "javascript" })
+  end,
 }
